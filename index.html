@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Event Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Web Development Workshop</h1>
+
+<p>
+This event helps students learn the basics of front-end development
+using HTML, CSS, and JavaScript.
+</p>
+
+<h2>Event Information</h2>
+
+<table>
+<tr>
+<th>Date</th>
+<td>20 April 2026</td>
+</tr>
+
+<tr>
+<th>Time</th>
+<td>10:00 AM</td>
+</tr>
+
+<tr>
+<th>Venue</th>
+<td>College Auditorium</td>
+</tr>
+
+<tr>
+<th>Organizer</th>
+<td>Computer Science Department</td>
+</tr>
+</table>
+
+<hr>
+
+<h2>Registration Form</h2>
+
+<form id="registrationForm">
+
+<fieldset>
+<legend>Personal Information</legend>
+
+<label>Name:</label>
+<input type="text" id="name" required>
+
+<label>Email:</label>
+<input type="email" id="email" required>
+
+<label>Phone:</label>
+<input type="tel" id="phone" required>
+
+<label>Date of Birth:</label>
+<input type="date">
+
+<label>Gender:</label>
+<input type="radio" name="gender">Male
+<input type="radio" name="gender">Female
+<input type="radio" name="gender">Other
+
+</fieldset>
+
+<fieldset>
+<legend>Event Selection</legend>
+
+<label>Select Event</label>
+<select id="event">
+<option>Web Development Workshop</option>
+<option>AI Seminar</option>
+<option>Cyber Security</option>
+</select>
+
+<label>Mode</label>
+<input type="radio" name="mode" value="Online">Online
+<input type="radio" name="mode" value="Offline">Offline
+
+</fieldset>
+
+<fieldset>
+<legend>Additional Details</legend>
+
+<label>College / Company</label>
+<input type="text">
+
+<label>Upload ID</label>
+<input type="file">
+
+<label>Comments</label>
+<textarea></textarea>
+
+</fieldset>
+
+<br>
+
+<input type="checkbox" required>
+I confirm that the above details are correct.
+
+<br><br>
+
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+</form>
+
+<hr>
+
+<h2>Registered Participants</h2>
+
+<table id="participantsTable">
+
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Event</th>
+<th>Mode</th>
+</tr>
+
+</table>
+
+<footer>
+
+<p>Contact Email: help@event.com</p>
+<p>Help Desk: +91 9876543210</p>
+<p>© 2026 Event Team</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
